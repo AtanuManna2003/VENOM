@@ -1,0 +1,31 @@
+# Secrets
+config.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Backups
+*backup*.py
+*.bak
+*.old
+
+# Personal data
+notes.txt
+venom_investigation_history.json
+venom_incidents.txt
+
+# Generated reports
+soc_reports/
+venom_soc_report.txt
+
+# Local test outputs
+*.tmp
+
+# Additional sensitive and test files
+test_config.json
+test_api*.py
+*.pyo
+*before_security_fix.py
