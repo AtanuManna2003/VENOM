@@ -45,9 +45,9 @@ log-analysis project built for cybersecurity learning and SOC practice.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AtanuManna2003/VENOM.git
 cd VENOM
-
+```
 
 ## Run
 
